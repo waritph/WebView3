@@ -46,7 +46,7 @@ class _MyHomePageState extends State<MyHomePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('WebView3')),
+      appBar: AppBar(title: const Text('WebView 3')),
       body: Column(
         children: [
           Expanded(child: WebViewWidget(controller: _controller)),
